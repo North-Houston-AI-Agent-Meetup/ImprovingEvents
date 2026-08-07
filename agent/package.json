@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build:data": "node src/extract-events.mjs",
-    "test": "node src/extract-events.mjs --check"
+    "check:latest": "node src/check-latest-post.mjs",
+    "test": "node src/extract-events.mjs --check && node --test"
   }
 }

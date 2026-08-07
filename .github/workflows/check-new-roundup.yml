@@ -1,0 +1,38 @@
+name: Check for new monthly meetup roundup
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * *"
+      timezone: "America/Chicago"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: linkedin-roundup-detector
+  cancel-in-progress: false
+
+jobs:
+  detect:
+    name: Detect Danyal's latest roundup
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Check recent public LinkedIn posts
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node agent/src/check-latest-post.mjs
+

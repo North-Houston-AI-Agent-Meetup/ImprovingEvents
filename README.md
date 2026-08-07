@@ -51,6 +51,17 @@ Canonical event pages take precedence over the LinkedIn roundup when they are av
 
 ## Planned automation
 
-The next milestone is a scheduled detector that checks for Danyal's newest monthly roundup, ignores posts already processed, extracts and verifies the events, and requests approval before publishing the next calendar.
+The repository includes a GitHub Actions detector that checks Danyal's recent public posts every day at 8:17 AM Central. When it recognizes a new roundup, it opens one GitHub issue containing the detected event lines and a review checklist. Existing issues are used to avoid duplicate alerts.
+
+### Enable the detector
+
+1. In Apify, copy your API token from **Settings → API & Integrations**.
+2. In this GitHub repository, open **Settings → Secrets and variables → Actions**.
+3. Create a repository secret named `APIFY_TOKEN` and paste the token there.
+4. Open **Actions → Check for new monthly meetup roundup → Run workflow** to test it immediately.
+
+The workflow uses `harvestapi/linkedin-profile-posts`, requests no comments or reactions, checks at most 10 posts, and caps each run at $0.10. The token is read only from GitHub Actions secrets.
+
+The detector intentionally opens a review issue instead of changing the live calendar. Event dates and registration pages should be verified before publishing.
 
 No API tokens or LinkedIn credentials are stored in this repository.

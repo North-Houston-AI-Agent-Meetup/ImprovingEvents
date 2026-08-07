@@ -28,7 +28,7 @@ The parser treats the roundup as a discovery source, not the final authority. Ca
 
 ## Current limitations
 
-- This prototype starts from a known LinkedIn post URL. Automatic discovery of Danyal's newest roundup is a later step.
+- Automatic discovery requires an `APIFY_TOKEN` GitHub Actions secret. The scheduled detector opens a review issue but does not publish unverified events automatically.
 - Several links point to organizer pages rather than event-specific pages.
 - LinkedIn media URLs can expire and should not be used as permanent website assets.
 - End times are left blank unless a canonical page confirms them.
