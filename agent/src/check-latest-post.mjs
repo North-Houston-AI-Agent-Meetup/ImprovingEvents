@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { scoreRoundupPost } from './roundup-parser.mjs';
 
 const PROFILE_URL = 'https://www.linkedin.com/in/danyalmahmud';
@@ -8,6 +9,7 @@ const MARKER_PREFIX = 'linkedin-post-id:';
 const apifyToken = process.env.APIFY_TOKEN;
 const githubToken = process.env.GITHUB_TOKEN;
 const repository = process.env.GITHUB_REPOSITORY;
+const baseline = JSON.parse(fs.readFileSync(new URL('../data/processed-posts.json', import.meta.url), 'utf8'));
 
 if (!apifyToken) throw new Error('APIFY_TOKEN is not configured as a GitHub Actions repository secret.');
 if (!githubToken || !repository) throw new Error('GitHub Actions repository context is unavailable.');
@@ -108,10 +110,11 @@ async function ensureLabel() {
 
 async function processedMarkers() {
   const issues = await github(`/issues?state=all&labels=${encodeURIComponent(LABEL)}&per_page=100`);
-  return new Set(issues.flatMap(issue => {
+  const issueMarkers = issues.flatMap(issue => {
     const matches = String(issue.body ?? '').matchAll(/<!--\s*linkedin-post-id:([^\s]+)\s*-->/g);
     return [...matches].map(match => match[1]);
-  }));
+  });
+  return new Set([...(baseline.processed_post_ids ?? []).map(String), ...issueMarkers]);
 }
 
 function monthLabel(events) {
@@ -175,4 +178,3 @@ for (const candidate of candidates) {
 }
 
 if (created === 0) console.log('The latest roundup has already been processed.');
-
