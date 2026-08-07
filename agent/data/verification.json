@@ -1,0 +1,109 @@
+{
+  "Code 4 Y’all": {
+    "status": "verified",
+    "verified_title": "AI Built It. Does It Actually Work?",
+    "end_time": "21:00",
+    "verification_source": "https://www.meetup.com/code4yall/events/315853120/"
+  },
+  "Houston Open Source Society": {
+    "status": "verified",
+    "verified_title": "First Wednesday Meeting",
+    "end_time": "21:00",
+    "verification_source": "https://houstonopensourcesociety.com/meetings/wednesday/first/"
+  },
+  "Side Project Society": {
+    "status": "partially_verified",
+    "verification_source": "https://www.linkedin.com/events/7478557614348476416",
+    "warnings": ["The destination is a LinkedIn event page whose details were not independently accessible."]
+  },
+  "Bad Movie Night": {
+    "status": "needs_review",
+    "warnings": ["The roundup did not include a registration link."]
+  },
+  "Product Houston": {
+    "status": "verified",
+    "verified_title": "Wade Pinder's Houston Startup Speedrun at Improving",
+    "end_time": "19:00",
+    "verification_source": "https://www.eventbrite.com/e/wade-pinders-houston-startup-speedrun-at-improving-tickets-1996460407823",
+    "price_note": "From $495"
+  },
+  "Goals Alliance": {
+    "status": "partially_verified",
+    "verification_source": "https://www.linkedin.com/company/goalsalliance/posts/",
+    "warnings": ["The link resolves to the organizer's LinkedIn posts, not an event-specific registration page."]
+  },
+  "Houston Sales Community": {
+    "status": "verified",
+    "verified_title": "Houston $ales Community: DOs & DON'Ts in $ales",
+    "end_time": "20:30",
+    "verification_source": "https://luma.com/3d3zd4by"
+  },
+  "Design Thinking and Innovation": {
+    "status": "verified",
+    "verified_title": "Designing for Enterprise Tools",
+    "end_time": "20:00",
+    "verification_source": "https://www.meetup.com/dt-i-org/events/315899544/"
+  },
+  "Agile HTX - Lean Beers": {
+    "status": "verified",
+    "verified_title": "SECOND THURSDAY - Agile HTX Connection: Lean Beers (August 2026)",
+    "end_time": "20:00",
+    "verification_source": "https://www.eventbrite.com/e/second-thursday-agile-htx-connection-lean-beers-august-2026-tickets-1991951138477"
+  },
+  "PyHou": {
+    "status": "needs_review",
+    "verification_source": "https://www.meetup.com/python-14/",
+    "warnings": ["The linked group page did not show an August 18 event during verification."]
+  },
+  "ProductTank Houston": {
+    "status": "verified",
+    "verified_title": "AI for Product Managers: Building Your AI OS & Second Brain",
+    "end_time": "20:00",
+    "verification_source": "https://www.meetup.com/producttank-houston/events/315877147/",
+    "venue_override": {
+      "name": "Improving",
+      "address": "10111 Richmond Ave, Suite 550",
+      "city": "Houston",
+      "region": "TX",
+      "postal_code": null,
+      "country": "US"
+    },
+    "warnings": ["The event page lists Suite 550 while the other Improving events list Suite 100."]
+  },
+  "Houston Business Analysts (HOUBAs)": {
+    "status": "partially_verified",
+    "verification_source": "https://www.linkedin.com/company/houston-business-analysts/",
+    "warnings": ["The organizer confirms third-Wednesday meetings, but an August event-specific page was not found."]
+  },
+  "Agile Leadership Network Houston": {
+    "status": "partially_verified",
+    "verification_source": "https://www.eventbrite.com/o/agile-leadership-network-houston-106338193",
+    "warnings": ["The link resolves to an organizer page rather than an event-specific page."]
+  },
+  "Houston AWS Group": {
+    "status": "needs_review",
+    "verification_source": "https://www.meetup.com/aws-houston/events/",
+    "warnings": ["The linked Meetup group showed zero upcoming events during verification."]
+  },
+  "Houston Java User Group": {
+    "status": "partially_verified",
+    "verification_source": "https://www.eventbrite.com/o/houston-java-users-group-64049228",
+    "warnings": ["The link resolves to an organizer page rather than an event-specific page."]
+  },
+  "Test Tribe": {
+    "status": "needs_review",
+    "verification_source": "https://www.meetup.com/the-test-tribe-houston/",
+    "warnings": ["The linked group page did not expose an August 27 event during verification."]
+  },
+  "The Houston Innovation Commons": {
+    "status": "needs_review",
+    "verification_source": "https://luma.com/houstoninnovationcommons",
+    "warnings": ["The organizer's Luma calendar displayed 'No Upcoming Events' during verification."]
+  },
+  "Code & Coffee Houston": {
+    "status": "verified",
+    "verified_title": "Houston Code & Coffee",
+    "end_time": "12:30",
+    "verification_source": "https://www.meetup.com/houston-code-and-coffee/events/315949333/"
+  }
+}

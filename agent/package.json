@@ -1,0 +1,10 @@
+{
+  "name": "linkedin-events-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node src/extract-events.mjs",
+    "test": "node src/extract-events.mjs --check"
+  }
+}

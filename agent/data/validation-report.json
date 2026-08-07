@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-08-07T19:29:02.311Z",
+  "source_post_url": "https://www.linkedin.com/posts/danyalmahmud_check-out-all-of-the-great-meetups-happening-activity-7490096744538677249-Gy0i",
+  "event_count": 18,
+  "status_counts": {
+    "verified": 8,
+    "partially_verified": 5,
+    "needs_review": 5
+  },
+  "errors": [],
+  "warnings": [
+    "2026-08-06-side-project-society: The destination is a LinkedIn event page whose details were not independently accessible.",
+    "2026-08-07-bad-movie-night: missing registration URL",
+    "2026-08-07-bad-movie-night: The roundup did not include a registration link.",
+    "2026-08-11-goals-alliance: The link resolves to the organizer's LinkedIn posts, not an event-specific registration page.",
+    "2026-08-18-producttank-houston: The event page lists Suite 550 while the other Improving events list Suite 100.",
+    "2026-08-18-pyhou: The linked group page did not show an August 18 event during verification.",
+    "2026-08-19-houston-business-analysts-houbas: The organizer confirms third-Wednesday meetings, but an August event-specific page was not found.",
+    "2026-08-20-agile-leadership-network-houston: The link resolves to an organizer page rather than an event-specific page.",
+    "2026-08-25-houston-aws-group: The linked Meetup group showed zero upcoming events during verification.",
+    "2026-08-26-houston-java-user-group: The link resolves to an organizer page rather than an event-specific page.",
+    "2026-08-27-test-tribe: The linked group page did not expose an August 27 event during verification.",
+    "2026-08-27-the-houston-innovation-commons: The organizer's Luma calendar displayed 'No Upcoming Events' during verification."
+  ],
+  "valid": true
+}
